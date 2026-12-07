@@ -2,6 +2,16 @@
 
 all notable changes to this project are documented here. format follows [keep a changelog](https://keepachangelog.com).
 
+## [0.3.1] — 2026-12-07
+
+### added
+- OSSF Scorecard workflow for supply-chain security analysis
+- Dependabot configuration for GitHub Actions and pip updates
+- CodeQL SAST workflow for Python
+
+### changed
+- hardened GitHub workflows with least-privilege permissions and SHA-pinned actions
+
 ## [0.2.3] — 2026-08-01
 
 ### added
@@ -43,6 +53,7 @@ first release published to PyPI from a prior state of the codebase. rolled forwa
 
 early internal release, never published to PyPI.
 
+[0.3.1]: https://github.com/siddhant-bayas/oxidize/releases/tag/v0.3.1
 [0.2.3]: https://github.com/siddhant-bayas/oxidize/releases/tag/v0.2.3
 [0.2.0]: https://github.com/siddhant-bayas/oxidize/releases/tag/v0.2.0
 [0.1.0]: https://github.com/siddhant-bayas/oxidize/releases/tag/v0.1.0
